@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><i class="fas fa-cloud-sun"></i> Weather Now</h1>
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search city...">
+        <button id="search-btn" title="Search"><i class="fas fa-search"></i></button>
+        <button id="locate-btn" title="Use My Location"><i class="fas fa-location-crosshairs"></i></button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Current Weather Section -->
+      <section class="weather-card">
+        <div class="weather-main">
+          <img id="weather-icon" src="" alt="Weather Icon">
+          <div>
+            <h2 id="city">City</h2>
+            <p id="description">Description</p>
+            <h3 id="temperature">--°C</h3>
+          </div>
+        </div>
+        <div class="weather-details">
+          <div><i class="fas fa-tint"></i> Humidity: <span id="humidity">--%</span></div>
+          <div><i class="fas fa-wind"></i> Wind Speed: <span id="wind-speed">-- m/s</span></div>
+          <div><i class="fas fa-sun"></i> UV Index: <span id="uv-index">--</span></div>
+          <div><i class="fas fa-smog"></i> Air Quality: <span id="air-quality">--</span></div>
+          <div><i class="fas fa-arrow-up"></i> Sunrise: <span id="sunrise">--:--</span></div>
+          <div><i class="fas fa-arrow-down"></i> Sunset: <span id="sunset">--:--</span></div>
+        </div>
+      </section>
+
+      <!-- Recommendations Section -->
+      <section class="recommendations">
+        <div class="rec-card" id="health-advice">Health Advice: --</div>
+        <div class="rec-card" id="clothing-suggestion">Clothing: --</div>
+        <div class="rec-card" id="travel-suggestion">Travel: --</div>
+        <div class="rec-card" id="food-suggestion">Food: --</div>
+        <div class="rec-card" id="drying-advice">Clothes Drying Advice: --</div> <!-- New -->
+      </section>
+
+      <!-- Forecast Section -->
+      <section class="forecast-section">
+        <h2>6-Day Forecast</h2>
+        <div id="forecast-container" class="forecast-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Powered by <a href="team" target="_blank">team</a></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
